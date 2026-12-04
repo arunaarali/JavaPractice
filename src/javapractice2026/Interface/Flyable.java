@@ -14,6 +14,7 @@ class SpaceCraft implements Flyable{
 
     @Override
     public void fly_obj() {
+        System.out.println("Spacecraft is launching into space.");
 
     }
 }
@@ -22,6 +23,7 @@ class Airplane implements Flyable {
 
     @Override
     public void fly_obj() {
+        System.out.println("Airplane is soaring through the clouds.");
 
     }
 }
@@ -30,6 +32,7 @@ class Helicopter implements Flyable{
 
         @Override
         public void fly_obj() {
+            System.out.println("Helicopter is hovering in the air.");
 
         }
     }
