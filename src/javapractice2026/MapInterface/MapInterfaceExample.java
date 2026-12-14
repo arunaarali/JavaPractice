@@ -6,6 +6,6 @@ package javapractice2026.MapInterface;
  */
 public class MapInterfaceExample {
     public static void main(String[] args){
-        
+
     }
 }
